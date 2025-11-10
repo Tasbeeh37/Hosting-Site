@@ -1,0 +1,168 @@
+body{
+    background: #3d3b3b;
+    margin: 0px;
+    padding: 0px;
+    color:#9b937a;
+    font-family: Tahoma,Geneva, sans-serif;
+    font-size: 13px;
+}
+
+#container{
+    margin: 0 auto;
+    width: 80%;
+    height: 130%;
+    Background: #262626;
+}
+
+#Hosting {
+Height:100px;
+Font-size:  48px;
+Color: #d8a729 ;
+float: left;
+    margin-top: 15px;
+    margin-bottom: 18px;
+    font-weight: bold;
+
+}
+#contact{
+    Color: #9b937a;
+	Font-size: 24 px;
+    float: right;
+    margin-top: 15px;
+    margin-bottom:18px;
+    text-align: right;
+
+   
+}
+#contact span{
+    Color: #d8a729;
+    Font-size: 24px;
+    font-weight: bold;
+}
+
+
+#Menu{
+Color: #b9640c;
+display: inline;
+
+}
+#Menu a{
+color:#b94a;
+}
+#Menu ul li{
+    margin-left:25px;
+    font-size: 14px;
+    display: inline; /* display the list horizontally*/
+    list-style: none;
+}
+#Menu a:hover{
+      color: #ffcc00;
+}
+
+a {text-decoration: none;}
+
+
+
+#middle{
+    background: url(images/middle.jpg) no-repeat;
+    background-size: 100%;
+    padding: 15px;
+    color: white;
+    height: 200px;
+    clear:both;
+
+}
+
+#middle p{
+    color:black;
+    font-size: 13px;
+}
+
+#middle i{ font-size:15px;
+     color:white
+}
+
+#middle h1{
+    font-size: 30px;
+}
+
+.button{
+	Display: block
+	Text-align: center
+    Height:45px
+	Width : 145 px
+	 background-image: url(images/btn_01.png) no repeat;
+	Background-size: 100%;;
+	Font-size:16px;
+	Color:black;
+}
+.button{
+    text-decoration: none;
+}
+.button hover{
+    color:orangered;
+}
+.button visited{
+    color:black;
+}
+
+#middle_left{
+    width: 50%;
+    clear:both;
+    float: left;
+}
+#server{
+    float: right;
+}
+
+#main{
+    color:#d8a729;
+    text-align: bold;
+    margin: 0 auto;
+    width:80%;
+    clear:both;
+    padding-top:2%;
+}
+#main_left{
+width:33.33%;
+float: left;
+background-image: url(images/btn_01.png) no repeat;
+}
+#main_middle{
+    text-align: left;
+    width:33.33%;
+    float: left;
+    background-image: url(images/btn_01.png) no repeat;
+}
+#main_right{
+    text-align: left;
+    width:33.33%;
+    float: left;
+    background-image: url(images/btn_01.png) no repeat;
+}
+#main span{
+    color:orange;
+}
+#main ul{
+    color: white;
+}
+#about{
+    clear: both;
+    padding: 30px 60px 30px 60px;
+}
+#about span{
+    color: white;
+}
+
+#footer{
+    text-align: center;
+    background-color: #1a1a1a;
+    height: 100%;
+}
+#footer a{
+color: white;
+text-decoration: none;
+}
+#footer a:hover{
+    color: orange;
+}
